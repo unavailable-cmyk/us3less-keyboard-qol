@@ -101,7 +101,8 @@ MenuScreen activeMenu() {
     if (!scene) return {};
     if (typeinfo_cast<CCTransitionScene*>(scene)) return {.transitioning = true};
     if (auto modal = frontModal(scene)) {
-        if (typeinfo_cast<KeybindCapturePopup*>(modal) || CCKeyboardDispatcher::get()->getCaptureMode() ||
+        // macOS bindings lack linkable RTTI for the native keybind popup.
+        if (CCKeyboardDispatcher::get()->getCaptureMode() || cocos::getObjectName(modal) == KeybindCapturePopup::CLASS_NAME ||
             typeinfo_cast<DialogLayer*>(modal)) {
             // These accept keyboard input themselves. Preserve the active
             // navigation mode for the menu they return to.
