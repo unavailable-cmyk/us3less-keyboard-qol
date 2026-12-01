@@ -1,0 +1,99 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"mac": "2.2091"
+	},
+	"id": "us3lesscreator.useless-keyboard-qol",
+	"name": "Us3less Keyboard QOL",
+	"version": "v1.0.0-beta",
+	"developer": "Us3lessCreator",
+	"description": "View and edit Geometry Dash and mod keybinds on an interactive keyboard or controller.",
+	"links": {
+		"source": "https://github.com/unavailable-cmyk/us3less-keyboard-qol"
+	},
+	"resources": {
+		"files": ["resources/ui/SetupPopup.json"]
+	},
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	},
+	"settings": {
+		"controller-model": {
+			"type": "string",
+			"name": "Controller model",
+			"description": "Pick the controller you want to see in the Keybind Manager.",
+			"default": "Xbox Series / One",
+			"one-of": ["Xbox Series / One", "Xbox 360", "DualShock 4", "DualSense", "Switch Pro", "Joy-Con Grip"]
+		},
+		"controller-open-shortcut": {
+			"type": "bool",
+			"name": "Open the Keybind Manager with left stick click",
+			"description": "Click the left stick to open or close the Keybind Manager. Turn this off to free up the button.",
+			"default": true
+		},
+		"controller-player": {
+			"type": "string",
+			"name": "Controller player slot",
+			"description": "Follow the controller you're using, or pick a player to stick with.",
+			"default": "Auto",
+			"one-of": ["Auto", "Player 1", "Player 2"]
+		},
+		"controller-home-navigation": {
+			"type": "bool",
+			"name": "Trigger navigation",
+			"description": "Hold both triggers to navigate the Keybind Manager with the bumpers, D-pad, or confirm button.",
+			"default": true
+		},
+		"keyboard-type": {
+			"type": "string",
+			"name": "Keyboard type",
+			"description": "Pick the layout shown in the Keybind Manager, or stick with the one you chose during setup.",
+			"default": "Use setup choice",
+			"one-of": ["Use setup choice", "60%", "65%", "75%", "TKL", "Full size"]
+		},
+		"scroll-up": {
+			"type": "keybind",
+			"name": "Scroll up",
+			"description": "Scroll up in a menu or pan up in the level editor.",
+			"category": "universal",
+			"default": "Shift+Up"
+		},
+		"scroll-down": {
+			"type": "keybind",
+			"name": "Scroll down",
+			"description": "Scroll down in a menu or pan down in the level editor.",
+			"category": "universal",
+			"default": "Shift+Down"
+		},
+		"scroll-left": {
+			"type": "keybind",
+			"name": "Scroll left",
+			"description": "Scroll a supported menu to the left or pan left in the level editor.",
+			"category": "universal",
+			"default": "Shift+Left"
+		},
+		"scroll-right": {
+			"type": "keybind",
+			"name": "Scroll right",
+			"description": "Scroll a supported menu to the right or pan right in the level editor.",
+			"category": "universal",
+			"default": "Shift+Right"
+		},
+		"keyboard-navigation-hint": {
+			"type": "bool",
+			"name": "Keyboard navigation hint",
+			"description": "Show a shortcut tip once when you press a key after 10 seconds without moving the mouse.",
+			"platforms": ["win", "mac"],
+			"default": true
+		},
+		"setup": {
+			"type": "button",
+			"name": "Setup",
+			"description": "Choose your language and keyboard layout.",
+			"buttons": {
+				"reopen": "Open setup"
+			}
+		}
+	}
+}

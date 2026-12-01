@@ -1,0 +1,54 @@
+{
+  "_ukq": {
+    "version": 1,
+    "screen": "setup-popup",
+    "window": {
+      "width-ratio": 0.5,
+      "height-ratio": 0.76
+    }
+  },
+  "after-transition": {
+    "children": {
+      "node": {
+        "ukq.setup.popup": {
+          "children": {
+            "node": {
+              "ukq.setup.close": { "attributes": {} },
+              "ukq.setup.card": { "attributes": {} },
+              "ukq.setup.glow": { "attributes": {} },
+              "ukq.setup.content": {
+                "children": {
+                  "node": {
+                    "ukq.setup.brand": { "attributes": {} },
+                    "ukq.setup.welcome": { "attributes": {} },
+                    "ukq.setup.language-prompt": { "attributes": {} },
+                    "ukq.setup.language-heading": { "attributes": {} },
+                    "ukq.setup.language.en": { "attributes": {} },
+                    "ukq.setup.language.pt-br": { "attributes": {} },
+                    "ukq.setup.language.es": { "attributes": {} },
+                    "ukq.setup.continue": { "attributes": {} },
+                    "ukq.setup.keyboard-prompt": { "attributes": {} },
+                    "ukq.setup.keyboard-hint": { "attributes": {} },
+                    "ukq.setup.keyboard.tab.60": { "attributes": {} },
+                    "ukq.setup.keyboard.tab.65": { "attributes": {} },
+                    "ukq.setup.keyboard.tab.75": { "attributes": {} },
+                    "ukq.setup.keyboard.tab.tkl": { "attributes": {} },
+                    "ukq.setup.keyboard.tab.full": { "attributes": {} },
+                    "ukq.setup.keyboard.frame": { "attributes": {} },
+                    "ukq.setup.keyboard.preview": { "attributes": {} },
+                    "ukq.setup.keyboard.name": { "attributes": {} },
+                    "ukq.setup.back": { "attributes": {} },
+                    "ukq.setup.finish": { "attributes": {} },
+                    "ukq.setup.status": { "attributes": {} },
+                    "ukq.setup.progress": { "attributes": {} },
+                    "ukq.setup.step-caption": { "attributes": {} }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
